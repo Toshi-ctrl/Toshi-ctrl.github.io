@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Confession</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ffe6f2, #ffb3d9);
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3em;
+            color: #d63384;
+        }
+        .confession {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .heart {
+            font-size: 2em;
+            color: red;
+            animation: beat 1s infinite;
+        }
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        button {
+            background: #d63384;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.2em;
+        }
+        button:hover {
+            background: #b0246a;
+        }
+    </style>
+</head>
+<body>
+    <h1>A Special Message for [Shatna]</h1>
+    <div class="confession">
+        <p>Hey [Shatna], Halooooo. I've been wanting to tell you this for a while...</p>
+        <p class="heart">❤️</p>
+        <p>I like you, I really do. Just hear me out first please, I don't want to pressure you or anything, I just want to get this out my chest. 
+
+Kitah takaw siguro election campaign sa upper mahayahay ulan-ulan pa nun, tos teh ikaw nakita ko pagpatak ng ulan (slow motion pa yun sa utak ko HAHAHA). Idk if ma remember mo yattu. Pero at that time di ko pa din alam pangalan mo, nalaman ko lang nung graduation niyo nung grade 12, hinanap ko pangalan mo sa invitation huhu (Ang creepy siguro pakinggan) 
+Then, after that I started to follow, no rather, stalk your account secretly. Tapos minsan di ko na natitiis puro heart nalang sa MD mo eh HAHAHA. 
+
+Salamuch for reading this, I hope you'll have a good day. Matane! !.</p>
+        <p>With all my heart,<br>[Toshi]</p>
+        <button onclick="alert('Thanks for reading! Reply to me at [mahmadaibhar@gmail.com]')">Reply to Me</button>
+    </div>
+    <script>
+        // Simple fade-in effect on load
+        document.addEventListener('DOMContentLoaded', function() {
+            const confession = document.querySelector('.confession');
+            confession.style.opacity = 0;
+            setTimeout(() => {
+                confession.style.transition = 'opacity 2s';
+                confession.style.opacity = 1;
+            }, 500);
+        });
+    </script>
+</body>
+</html>
+
+
+
